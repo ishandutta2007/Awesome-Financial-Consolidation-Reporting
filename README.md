@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Hyperion Financial Management (HFM) & Oracle Cloud EPM](https://oracle.com)**  
-
-  Industry-benchmark enterprise financial consolidation and close platform handling complex multi-GAAP/IFRS ownership hierarchies, intercompany eliminations, FX translation, and narrative reporting.
-
-
-
-- **[OneStream](https://onestream.com)**  
-
-  Unified Corporate Performance Management (CPM) platform built on Extensible Dimensionality uniting financial consolidation, close management, planning, and financial data quality in one application.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Leading financial close and account reconciliation SaaS automating intercompany transaction matching, balance sheet substantiation, journal entry governance, and audit binder preparation.
-
-
-
-- **[Workiva](https://workiva.com)**  
-
-  Connected statutory reporting, SEC/ESEF XBRL filing, and ESG disclosure platform linking consolidated ERP numbers directly into board packs, 10-K/10-Q filings, and audit trails.
-
-
-
-- **[Anaplan (with Fluence Technologies)](https://anaplan.com)**  
-
-  Cloud-native Connected Planning and financial consolidation suite uniting multi-entity close, intercompany eliminations, and real-time enterprise FP&A scenario modeling.
-
-
-
-- **[Planful](https://planful.com)**  
-
-  Cloud Financial Performance Management (FPM) platform automating multi-entity financial consolidation, currency conversion, structured budgeting, and executive management reporting.
-
-
-
-- **[LucaNet](https://lucanet.com)**  
-
-  Dedicated financial consolidation, planning, and disclosure management software renowned for out-of-the-box ERP connectors, automated consolidation wizards, and IFRS/GAAP compliance.
-
-
-
-- **[Wolters Kluwer CCH Tagetik](https://wolterskluwer.com)**  
-
-  Comprehensive Corporate Performance Management suite covering complex regulatory consolidation, ESG/CSRD reporting, corporate tax provisioning, and integrated business planning.
-
-
-
-- **[Fluence Technologies (by Anaplan)](https://fluencetech.com)**  
-
-  Purpose-built cloud financial consolidation and close software featuring an Excel-native reporting interface, automated intercompany eliminations, and cash-flow consolidation.
-
-
-
-- **[Prophix One](https://prophix.com)**  
-
-  Financial Performance Platform uniting automated multi-entity financial consolidation, intercompany management, account reconciliation, and collaborative budgeting/forecasting.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Hyperion Financial Management (HFM) & Oracle Cloud EPM](https://oracle.com)** | Industry-benchmark enterprise financial consolidation and close platform handling complex multi-GAAP/IFRS ownership hierarchies, intercompany eliminations, FX translation, and narrative reporting. | Starts at **$250/user/month** (EPM Standard, 10-user min = ~$30,000/yr); EPM Enterprise at $500/user/month (25-user min). | No always-free tier for EPM Cloud; **$300 free credit for 30 days** on general OCI Free Tier, or guided trial via Oracle sales. | ~$53B+ annual revenue / ~$450B+ market cap (NYSE: ORCL) |
+| **[Wolters Kluwer CCH Tagetik](https://wolterskluwer.com)** | Comprehensive Corporate Performance Management suite covering complex regulatory consolidation, ESG/CSRD reporting, corporate tax provisioning, and integrated business planning. | Starts around **$50,000/year** for entry-level deployments (mid-market/enterprise typically $150,000–$220,000+/yr). | No self-service free tier or free trial; **guided live demo only** via Wolters Kluwer sales. | ~€5.9B annual revenue / ~€35B+ market cap (AMS: WKL) |
+| **[Anaplan (with Fluence Technologies)](https://anaplan.com)** | Cloud-native Connected Planning and financial consolidation suite uniting multi-entity close, intercompany eliminations, and real-time enterprise FP&A scenario modeling. | Starts at **$30,000–$50,000/year** for small/single-use-case teams (enterprise $150,000–$1M+/yr). | No self-service free tier or free trial; **guided live demo only** via Anaplan sales. | **$10.4B valuation** (Thoma Bravo acquisition) / ~$592M+ annual revenue |
+| **[OneStream](https://onestream.com)** | Unified Corporate Performance Management (CPM) platform built on Extensible Dimensionality uniting financial consolidation, close management, planning, and financial data quality in one application. | Starts around **$200,000/year** for entry-level software licenses (enterprise $1M+/yr). | No self-service free tier or free trial; **custom demo & consultation only** via sales. | **$6.4B valuation** (Hg take-private, Jan 2026) / ~$595M annual revenue |
+| **[Workiva](https://workiva.com)** | Connected statutory reporting, SEC/ESEF XBRL filing, and ESG disclosure platform linking consolidated ERP numbers directly into board packs, 10-K/10-Q filings, and audit trails. | Enterprise quote-based (typically **$50,000+/year** depending on modules/solutions; unlimited seats in many packages). | No self-service free tier or free trial; **custom demo only** via Workiva sales. | **~$3.4B market cap** / ~$1B TTM revenue (NYSE: WK) |
+| **[BlackLine](https://blackline.com)** | Leading financial close and account reconciliation SaaS automating intercompany transaction matching, balance sheet substantiation, journal entry governance, and audit binder preparation. | Starts around **$17,500/year** for entry-level contracts (median $34,000–$77,000+/yr). | No self-service free tier or free trial; **scheduled demo & PoC only** via sales. | **~$1.4B–$1.5B market cap** / ~$748M TTM revenue (NASDAQ: BL) |
+| **[LucaNet](https://lucanet.com)** | Dedicated financial consolidation, planning, and disclosure management software renowned for out-of-the-box ERP connectors, automated consolidation wizards, and IFRS/GAAP compliance. | Quote-based across Basic/Advanced/Professional tiers (12-month min; typically **$30,000+/year**). | No self-service free tier or free trial; **guided live demo & custom PoC** via sales. | **>€200M ARR** (private, Hg Capital backed) |
+| **[Planful](https://planful.com)** | Cloud Financial Performance Management (FPM) platform automating multi-entity financial consolidation, currency conversion, structured budgeting, and executive management reporting. | Starts at **$15,000–$30,000/year** for entry-level setups (median ~$40,000–$43,000/yr). | No self-service free tier or free trial; **custom demo & consultation only** via sales. | **~$140M–$145M ARR** (private, Vector Capital backed) |
+| **[Prophix One](https://prophix.com)** | Financial Performance Platform uniting automated multi-entity financial consolidation, intercompany management, account reconciliation, and collaborative budgeting/forecasting. | Starts around **$50,000/year** for entry-level deployments (mid-market $50,000–$200,000+/yr). | No self-service free tier or free trial; **guided walkthrough & demo only** via sales. | **>$100M ARR** (private, Hg Capital backed) |
+| **[Fluence Technologies (by Anaplan)](https://fluencetech.com)** | Purpose-built cloud financial consolidation and close software featuring an Excel-native reporting interface, automated intercompany eliminations, and cash-flow consolidation. | Custom quote-based (typically **$30,000+/year** for mid-market/enterprise consolidation). | No self-service free tier or free trial; **personalized demo only** via sales. | Acquired by Anaplan (Apr 2024); ~$10.2M–$17.2M VC funding prior |
 
 
 
