@@ -135,6 +135,17 @@ Contributions are welcome! Please open a Pull Request to add or update entries:
 
 ---
 
+## 💖 Support
+
+Thank you for exploring **Awesome Financial Consolidation & Reporting**! If you found this directory helpful:
+
+- ⭐ **Star** this repository to show your support and help others discover it.
+- 🍴 **Fork** it to customize or contribute your favorite tools.
+- 📢 **Share** it with fellow CFOs, group controllers, consolidation accountants, and finance engineers.
+- ☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
 ## ⚠️ Disclaimer
 
 This list is provided for informational purposes only. Pricing, market valuations, and feature sets change frequently—always verify directly with the vendor or project repository before making procurement or architectural decisions.
